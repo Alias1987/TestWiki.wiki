@@ -6,3 +6,5 @@
 `npm install`
 
 Volver a la [Home](Home)
+
+Volver a la [Página inicial](https://github.com/Alias1987/TestWiki/wiki)
