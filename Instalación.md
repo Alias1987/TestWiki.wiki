@@ -3,7 +3,9 @@
 1. Paso 1, ...
 2. Paso 2, ...
 
-`npm install`
+Finalizar con `npm install`
+
+Borrar las branches que no sirvan. 
 
 Volver a la [Home](Home)
 
